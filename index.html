@@ -41,7 +41,7 @@
       --origin-text: #563278;
       --grammar-bg: #FFFFFF;
       --grammar-border: #e5d8c1;
-      --header-offset: 64px;
+      --header-offset: 72px;
     }
 
     * { box-sizing: border-box; }
@@ -62,13 +62,13 @@
     section[id],
     h2[id],
     .audio-panel[id] {
-      scroll-margin-top: calc(var(--header-offset) + 14px);
+      scroll-margin-top: calc(var(--header-offset) + 16px);
     }
 
     header {
       background: #fffaf0;
       border-bottom: 1px solid var(--border);
-      padding: 8px clamp(10px, 2vw, 24px);
+      padding: 8px clamp(10px, 2vw, 20px);
       position: sticky;
       top: 0;
       z-index: 30;
@@ -82,12 +82,12 @@
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 8px 14px;
+      gap: 10px;
       position: relative;
     }
 
     .header-brand {
-      font-size: clamp(0.98rem, 0.8vw + 0.78rem, 1.14rem);
+      font-size: clamp(0.98rem, 0.9vw + 0.75rem, 1.14rem);
       font-weight: 400;
       color: var(--primary);
       line-height: 1.3;
@@ -97,7 +97,7 @@
     .header-nav-row {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
+      justify-content: flex-end;
       align-items: center;
       gap: 6px;
     }
@@ -107,11 +107,11 @@
       color: var(--nav-text);
       border-color: var(--nav-border);
       box-shadow: 0 2px 0 var(--nav-shadow);
-      padding: 4px 8px;
-      border-radius: 7px;
-      font-size: clamp(0.78rem, 0.25vw + 0.74rem, 0.85rem);
-      line-height: 1.25;
+      padding: 4px 9px;
+      font-size: 0.8rem;
+      line-height: 1.35;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .header-nav-row button:hover:not(:disabled) {
@@ -868,15 +868,17 @@
     @media (max-width: 720px) {
       .header-bar {
         flex-direction: column;
-        justify-content: center;
+        align-items: center;
         gap: 6px;
       }
       .header-nav-row {
+        justify-content: center;
+        max-width: 340px;
         gap: 5px;
       }
       .header-nav-row button {
         padding: 4px 7px;
-        font-size: 0.78rem;
+        font-size: 0.76rem;
       }
     }
 
@@ -884,10 +886,6 @@
       button {
         padding: 6px 10px;
         font-size: 0.84rem;
-      }
-      .header-nav-row button {
-        padding: 4px 6px;
-        font-size: 0.76rem;
       }
       .bcn-gallery-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -900,7 +898,7 @@
     <div class="header-bar">
       <div class="header-brand">西文深度閱讀站</div>
 
-      <nav class="header-nav-row" aria-label="主要導覽列">
+      <div class="header-nav-row" aria-label="主導覽選單">
         <button type="button" data-jump="top">首頁</button>
         <button type="button" data-jump="article">文章</button>
         <button type="button" data-jump="audio">朗讀</button>
@@ -909,7 +907,7 @@
         <button type="button" data-jump="grammar">文法</button>
         <button type="button" data-jump="quiz">測驗</button>
         <button type="button" id="openOverviewMenuBtn">文章總覽</button>
-      </nav>
+      </div>
     </div>
   </header>
 
@@ -938,11 +936,11 @@
     const FOUR_PETAL_FLOWER_ICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
       <rect width="180" height="180" rx="34" ry="34" fill="#f5ead6" />
       <g transform="translate(90, 90) rotate(45)" fill="none" stroke="#c85a17" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="0" cy="-37" r="21" fill="#f5ead6" />
-        <circle cx="0" cy="37" r="21" fill="#f5ead6" />
-        <circle cx="-37" cy="0" r="21" fill="#f5ead6" />
-        <circle cx="37" cy="0" r="21" fill="#f5ead6" />
-        <circle cx="0" cy="0" r="15" fill="#f5ead6" />
+        <circle cx="0" cy="-32" r="24" />
+        <circle cx="0" cy="32" r="24" />
+        <circle cx="-32" cy="0" r="24" />
+        <circle cx="32" cy="0" r="24" />
+        <circle cx="0" cy="0" r="24" fill="#f5ead6" />
       </g>
     </svg>`;
 
@@ -1832,7 +1830,7 @@
             esQ: "4. ¿Cuál es un problema que mencionan profesores y empresas?",
             caQ: "4. Quin problema mencionen els professors i les empreses?",
             enQ: "4. What problem do teachers and companies point out?",
-            zhQ: "4. 老師與企業提到哪一個潛在問題？",
+            zhQ: "4. 老師與企業提到哪一個潛張問題？",
             esOpts: ["La IA a veces comete errores", "La IA nunca funciona de día", "La IA es más pesada que un coche", "La IA prohíbe leer"],
             caOpts: ["La IA de vegades comet errors", "La IA no funciona mai de dia", "La IA és més pesant que un cotxe", "La IA prohibeix llegir"],
             enOpts: ["AI sometimes makes mistakes", "AI never works during the day", "AI is heavier than a car", "AI bans reading"],
@@ -1959,7 +1957,7 @@
             zhOpts: ["por eso", "nunca", "todavía", "apenas"],
             answer: 0,
             esExplain: "'Por eso' introduce la consecuencia lógica.",
-            caExplain: "'Per això' introdueix la conseqüència lógica.",
+            caExplain: "'Per això' introdueix la conseqüència lògica.",
             enExplain: "'Por eso' means 'therefore' or 'that is why', introducing a result.",
             zhExplain: "por eso 用來引出前面的原因所導致的結果（因此）。"
           },
@@ -1974,7 +1972,7 @@
             zhOpts: ["非常無聊的", "多樣化的、不同類型的", "只給小孩的", "太長的"],
             answer: 1,
             esExplain: "'Variadas' significa que tienen variedad o diferencia.",
-            caExplain: "'Variades' vol dir que són diverses o de diferents tipus.",
+            caExplain: "'Variades' significa que són diverses o de diferents tipus.",
             enExplain: "'Variadas' means varied or diverse.",
             zhExplain: "variadas 指「多樣化的、豐富多變的」。"
           },
@@ -3531,16 +3529,16 @@
         quizLang = "es";
         render();
       });
-      document.getElementById("langCaBtn").addEventListener("click", () => {
-        quizLang = "ca";
+      document.getElementById("langZhBtn").addEventListener("click", () => {
+        quizLang = "zh";
         render();
       });
       document.getElementById("langEnBtn").addEventListener("click", () => {
         quizLang = "en";
         render();
       });
-      document.getElementById("langZhBtn").addEventListener("click", () => {
-        quizLang = "zh";
+      document.getElementById("langCaBtn").addEventListener("click", () => {
+        quizLang = "ca";
         render();
       });
       document.getElementById("resetQuizBtn").addEventListener("click", () => {
