@@ -6,17 +6,8 @@
   <meta name="apple-mobile-web-app-title" content="西文深度閱讀站" />
   <meta name="theme-color" content="#fffaf0" />
   <title>西文深度閱讀站</title>
-  <link
-    id="faviconLink"
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect x='14' y='14' width='152' height='152' rx='40' fill='%23f5ead6'/%3E%3Cg transform='translate(90,90) rotate(45)'%3E%3Ccircle cx='0' cy='0' r='16' fill='none' stroke='%23c85a17' stroke-width='8'/%3E%3Cpath d='M-11.3 -11.3 A 26 26 0 1 1 11.3 -11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M11.3 -11.3 A 26 26 0 1 1 11.3 11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M11.3 11.3 A 26 26 0 1 1 -11.3 11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M-11.3 11.3 A 26 26 0 1 1 -11.3 -11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E"
-  />
-  <link
-    id="appleTouchIconLink"
-    rel="apple-touch-icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect x='14' y='14' width='152' height='152' rx='40' fill='%23f5ead6'/%3E%3Cg transform='translate(90,90) rotate(45)'%3E%3Ccircle cx='0' cy='0' r='16' fill='none' stroke='%23c85a17' stroke-width='8'/%3E%3Cpath d='M-11.3 -11.3 A 26 26 0 1 1 11.3 -11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M11.3 -11.3 A 26 26 0 1 1 11.3 11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M11.3 11.3 A 26 26 0 1 1 -11.3 11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M-11.3 11.3 A 26 26 0 1 1 -11.3 -11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E"
-  />
+  <link id="faviconLink" rel="icon" type="image/png" sizes="180x180" href="" />
+  <link id="appleTouchIconLink" rel="apple-touch-icon" sizes="180x180" href="" />
   <style>
     :root {
       --primary: #c85a17;
@@ -96,7 +87,7 @@
 
     .header-brand {
       font-size: clamp(1.02rem, 1.1vw + 0.78rem, 1.2rem);
-      font-weight: 800;
+      font-weight: 400;
       color: var(--primary);
       line-height: 1.3;
       white-space: nowrap;
@@ -299,7 +290,7 @@
       color: var(--text);
       font-size: 0.86rem;
       font-weight: 500;
-      max-width: min(230px, 100%);
+      max-width: min(260px, 100%);
       box-shadow: 0 2px 0 var(--warm-shadow);
     }
 
@@ -338,7 +329,7 @@
     }
 
     .bcn-title {
-      font-weight: 800;
+      font-weight: 400;
       font-size: clamp(0.98rem, 0.7vw + 0.85rem, 1.12rem);
       color: var(--text);
     }
@@ -869,6 +860,11 @@
       transform: translateY(-2px);
       box-shadow: 0 5px 0 var(--primary-shadow);
     }
+    .chevron-up-icon {
+      width: 18px;
+      height: 18px;
+      display: block;
+    }
 
     @media (max-width: 900px) {
       .header-bar {
@@ -922,13 +918,26 @@
   <main id="app"></main>
 
   <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="回到最上方" title="回到最上方">
-    ↑
+    <svg class="chevron-up-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="5 15 12 8 19 15" />
+    </svg>
   </button>
 
   <script>
     const PLAY_ICON = `<svg class="btn-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><polygon points="4,2.5 13.5,8 4,13.5" /></svg>`;
     const PAUSE_ICON = `<svg class="btn-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3.5" y="2.5" width="3.2" height="11" rx="1" /><rect x="9.3" y="2.5" width="3.2" height="11" rx="1" /></svg>`;
     const STOP_ICON = `<svg class="btn-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3.5" y="3.5" width="9" height="9" rx="1.2" /></svg>`;
+
+    const FOUR_PETAL_FLOWER_ICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+      <rect width="180" height="180" rx="34" ry="34" fill="#f5ead6" />
+      <g fill="none" stroke="#c85a17" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M90 66 C74 28, 28 32, 66 90" />
+        <path d="M90 66 C106 28, 152 32, 114 90" />
+        <path d="M114 90 C152 106, 148 152, 90 114" />
+        <path d="M90 114 C74 152, 28 148, 66 90" />
+        <circle cx="90" cy="90" r="16" fill="#f5ead6" />
+      </g>
+    </svg>`;
 
     const ES_VOICE_WHITELIST = [
       { name: "Mónica", displayLang: "es-ES", langs: ["es-ES"] },
@@ -1698,6 +1707,7 @@
         phrases: [
           {
             phrase: "en los últimos años",
+            caWord: "",
             caPhrase: "en els últims anys",
             meaning: "在最近幾年裡（EN: in recent years）",
             example: "En los últimos años cambió mucho nuestra forma de comprar.",
@@ -2627,12 +2637,55 @@
     const overviewMenuPopover = document.getElementById("overviewMenuPopover");
     const overviewTitleList = document.getElementById("overviewTitleList");
 
-    function syncAppIcon() {
+    function applyPngDataUrlToIconLinks(pngDataUrl) {
+      if (!pngDataUrl) return;
       const faviconEl = document.getElementById("faviconLink");
       const appleTouchIconEl = document.getElementById("appleTouchIconLink");
-      if (faviconEl && appleTouchIconEl && faviconEl.getAttribute("href")) {
-        appleTouchIconEl.setAttribute("href", faviconEl.getAttribute("href"));
+      if (faviconEl) {
+        faviconEl.setAttribute("type", "image/png");
+        faviconEl.setAttribute("sizes", "180x180");
+        faviconEl.setAttribute("href", pngDataUrl);
       }
+      if (appleTouchIconEl) {
+        appleTouchIconEl.setAttribute("sizes", "180x180");
+        appleTouchIconEl.setAttribute("href", pngDataUrl);
+      }
+    }
+
+    function create180PngIconDataUrl() {
+      const canvas = document.createElement("canvas");
+      canvas.width = 180;
+      canvas.height = 180;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return "";
+
+      ctx.fillStyle = "#f5ead6";
+      ctx.fillRect(0, 0, 180, 180);
+
+      const img = new Image();
+      img.onload = () => {
+        ctx.fillStyle = "#f5ead6";
+        ctx.fillRect(0, 0, 180, 180);
+        const scale = Math.max(180 / img.width, 180 / img.height);
+        const drawW = img.width * scale;
+        const drawH = img.height * scale;
+        const dx = (180 - drawW) / 2;
+        const dy = (180 - drawH) / 2;
+        ctx.drawImage(img, dx, dy, drawW, drawH);
+        try {
+          applyPngDataUrlToIconLinks(canvas.toDataURL("image/png"));
+        } catch (_) {
+          // 保留預設繪製結果
+        }
+      };
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(FOUR_PETAL_FLOWER_ICON_SVG);
+
+      return canvas.toDataURL("image/png");
+    }
+
+    function syncAppIcon() {
+      const initialPng = create180PngIconDataUrl();
+      applyPngDataUrlToIconLinks(initialPng);
     }
 
     function normalizeVoiceName(str) {
@@ -2744,7 +2797,10 @@
           selectedEsVoiceURI = esWhitelistVoices[0].voiceURI;
         }
       } else {
-        selectedEsVoiceURI = "";
+        const esFallback = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("es"));
+        if (esFallback.length > 0 && !esFallback.some(v => v.voiceURI === selectedEsVoiceURI)) {
+          selectedEsVoiceURI = esFallback[0].voiceURI;
+        }
       }
 
       if (enWhitelistVoices.length > 0) {
@@ -2752,7 +2808,10 @@
           selectedEnVoiceURI = enWhitelistVoices[0].voiceURI;
         }
       } else {
-        selectedEnVoiceURI = "";
+        const enFallback = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("en"));
+        if (enFallback.length > 0 && !enFallback.some(v => v.voiceURI === selectedEnVoiceURI)) {
+          selectedEnVoiceURI = enFallback[0].voiceURI;
+        }
       }
 
       if (caVoices.length > 0 && !caVoices.some(v => v.voiceURI === selectedCaVoiceURI)) {
@@ -3030,24 +3089,38 @@
     function buildVoiceOptions(mode, selectedURI) {
       if (mode === "es") {
         const esList = getOrderedWhitelistVoices(ES_VOICE_WHITELIST);
-        if (esList.length === 0) {
-          return `<option value="">無符合聲線</option>`;
+        if (esList.length > 0) {
+          return esList.map(v => {
+            const isSel = v.voiceURI === selectedURI ? "selected" : "";
+            return `<option value="${v.voiceURI}" ${isSel}>${v.label}</option>`;
+          }).join("");
         }
-        return esList.map(v => {
-          const isSel = v.voiceURI === selectedURI ? "selected" : "";
-          return `<option value="${v.voiceURI}" ${isSel}>${v.label}</option>`;
-        }).join("");
+        const esFallback = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("es"));
+        if (esFallback.length > 0) {
+          return esFallback.map(v => {
+            const isSel = v.voiceURI === selectedURI ? "selected" : "";
+            return `<option value="${v.voiceURI}" ${isSel}>${v.name} (${v.lang})</option>`;
+          }).join("");
+        }
+        return `<option value="">系統預設西文語音</option>`;
       }
 
       if (mode === "en") {
         const enList = getOrderedWhitelistVoices(EN_VOICE_WHITELIST);
-        if (enList.length === 0) {
-          return `<option value="">無符合聲線</option>`;
+        if (enList.length > 0) {
+          return enList.map(v => {
+            const isSel = v.voiceURI === selectedURI ? "selected" : "";
+            return `<option value="${v.voiceURI}" ${isSel}>${v.label}</option>`;
+          }).join("");
         }
-        return enList.map(v => {
-          const isSel = v.voiceURI === selectedURI ? "selected" : "";
-          return `<option value="${v.voiceURI}" ${isSel}>${v.label}</option>`;
-        }).join("");
+        const enFallback = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("en"));
+        if (enFallback.length > 0) {
+          return enFallback.map(v => {
+            const isSel = v.voiceURI === selectedURI ? "selected" : "";
+            return `<option value="${v.voiceURI}" ${isSel}>${v.name} (${v.lang})</option>`;
+          }).join("");
+        }
+        return `<option value="">系統預設英文語音</option>`;
       }
 
       const filtered = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("ca"));
