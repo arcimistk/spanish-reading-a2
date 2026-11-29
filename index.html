@@ -3,18 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="西文深度閱讀站" />
   <meta name="theme-color" content="#fffaf0" />
   <title>西文深度閱讀站</title>
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='26' fill='%23efe3cc'/%3E%3Crect x='10' y='10' width='108' height='108' rx='20' fill='none' stroke='%23c8b28e' stroke-width='3'/%3E%3Cg transform='translate(64,64)'%3E%3Cellipse cx='0' cy='-25' rx='12' ry='21' fill='%23d48c46' stroke='%238c5220' stroke-width='2.5'/%3E%3Cellipse cx='0' cy='25' rx='12' ry='21' fill='%23d48c46' stroke='%238c5220' stroke-width='2.5'/%3E%3Cellipse cx='-25' cy='0' rx='21' ry='12' fill='%23d48c46' stroke='%238c5220' stroke-width='2.5'/%3E%3Cellipse cx='25' cy='0' rx='21' ry='12' fill='%23d48c46' stroke='%238c5220' stroke-width='2.5'/%3E%3Ccircle cx='0' cy='0' r='11' fill='%23f5d08a' stroke='%238c5220' stroke-width='2.5'/%3E%3Ccircle cx='0' cy='0' r='4' fill='%238c5220'/%3E%3C/g%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect x='14' y='14' width='152' height='152' rx='40' fill='%23f5ead6'/%3E%3Cg transform='translate(90,90) rotate(45)'%3E%3Ccircle cx='0' cy='0' r='16' fill='none' stroke='%23c85a17' stroke-width='8'/%3E%3Cpath d='M-11.3 -11.3 A 26 26 0 1 1 11.3 -11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M11.3 -11.3 A 26 26 0 1 1 11.3 11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M11.3 11.3 A 26 26 0 1 1 -11.3 11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M-11.3 11.3 A 26 26 0 1 1 -11.3 -11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E"
   />
   <link
     rel="apple-touch-icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23efe3cc'/%3E%3Crect x='14' y='14' width='152' height='152' rx='28' fill='none' stroke='%23c8b28e' stroke-width='4'/%3E%3Cg transform='translate(90,90)'%3E%3Cellipse cx='0' cy='-35' rx='17' ry='29' fill='%23d48c46' stroke='%238c5220' stroke-width='3.5'/%3E%3Cellipse cx='0' cy='35' rx='17' ry='29' fill='%23d48c46' stroke='%238c5220' stroke-width='3.5'/%3E%3Cellipse cx='-35' cy='0' rx='29' ry='17' fill='%23d48c46' stroke='%238c5220' stroke-width='3.5'/%3E%3Cellipse cx='35' cy='0' rx='29' ry='17' fill='%23d48c46' stroke='%238c5220' stroke-width='3.5'/%3E%3Ccircle cx='0' cy='0' r='15' fill='%23f5d08a' stroke='%238c5220' stroke-width='3.5'/%3E%3Ccircle cx='0' cy='0' r='5.5' fill='%238c5220'/%3E%3C/g%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect x='14' y='14' width='152' height='152' rx='40' fill='%23f5ead6'/%3E%3Cg transform='translate(90,90) rotate(45)'%3E%3Ccircle cx='0' cy='0' r='16' fill='none' stroke='%23c85a17' stroke-width='8'/%3E%3Cpath d='M-11.3 -11.3 A 26 26 0 1 1 11.3 -11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M11.3 -11.3 A 26 26 0 1 1 11.3 11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M11.3 11.3 A 26 26 0 1 1 -11.3 11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M-11.3 11.3 A 26 26 0 1 1 -11.3 -11.3' fill='none' stroke='%23c85a17' stroke-width='8' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E"
   />
   <style>
     :root {
@@ -66,7 +65,6 @@
       scroll-margin-top: calc(var(--header-offset) + 14px);
     }
 
-    /* 頂端固定導覽列：左品牌、中兩排置中對齊選單、右上下篇 */
     header {
       background: #fffaf0;
       border-bottom: 1px solid var(--border);
@@ -80,15 +78,15 @@
     .header-bar {
       max-width: 1140px;
       margin: 0 auto;
-      display: grid;
-      grid-template-columns: minmax(150px, 1fr) auto minmax(190px, 1fr);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
       align-items: center;
       gap: 12px;
       position: relative;
     }
 
     .header-brand {
-      justify-self: start;
       font-size: clamp(1.02rem, 1.1vw + 0.78rem, 1.2rem);
       font-weight: 800;
       color: var(--primary);
@@ -97,7 +95,6 @@
     }
 
     .header-nav-stack {
-      justify-self: center;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -112,23 +109,6 @@
       gap: 8px;
     }
 
-    .lesson-pager-group {
-      justify-self: end;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .unit-label {
-      font-weight: 700;
-      font-size: 0.85rem;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-
-    /* 點擊「文章總覽」跳出的選單彈窗 */
     .overview-menu-backdrop {
       position: fixed;
       inset: 0;
@@ -211,7 +191,6 @@
       color: var(--text);
     }
 
-    /* #FFFCF6 按鈕 + 單一底色陰影 */
     button {
       cursor: pointer;
       background: var(--warm-btn);
@@ -286,7 +265,6 @@
       gap: 20px;
     }
 
-    /* 巴塞隆納 SVG 插畫橫幅 */
     .bcn-banner {
       background: var(--card);
       border: 1px solid var(--border);
@@ -421,7 +399,6 @@
       line-height: 1.3;
     }
 
-    /* 輕微動態效果 */
     @keyframes gentleFloat {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-3px); }
@@ -474,7 +451,6 @@
       }
     }
 
-    /* 本機 JSON 管理列 */
     .io-bar {
       display: flex;
       flex-wrap: wrap;
@@ -491,36 +467,6 @@
     .io-title { font-weight: 700; font-size: 0.96rem; color: var(--text); }
     .io-desc { font-size: 0.85rem; color: var(--muted); }
     .io-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-
-    .sync-drawer {
-      width: 100%;
-      display: none;
-      flex-direction: column;
-      gap: 8px;
-      padding-top: 10px;
-      border-top: 1px dashed var(--border);
-    }
-    .sync-drawer.open {
-      display: flex;
-    }
-    .sync-textarea {
-      width: 100%;
-      min-height: 76px;
-      padding: 8px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--warm-border);
-      background: #fffdf8;
-      color: var(--text);
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.82rem;
-      resize: vertical;
-    }
-    .sync-btns {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
 
     .io-status {
       width: 100%;
@@ -592,7 +538,6 @@
       padding-left: 10px;
     }
 
-    /* 文章內容底色改為白色 */
     .es-text {
       font-size: clamp(1rem, 0.45vw + 0.92rem, 1.12rem);
       background: #FFFFFF;
@@ -656,12 +601,30 @@
       border-radius: 12px;
     }
 
-    .audio-controls-row,
-    .voice-select-row {
+    .audio-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
+    }
+
+    .btn-with-icon {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-icon {
+      width: 13px;
+      height: 13px;
+      flex: 0 0 auto;
+    }
+
+    .speed-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-right: 2px;
     }
 
     .voice-field {
@@ -833,7 +796,6 @@
       color: var(--muted);
     }
 
-    /* 常駐右下角純向上箭頭按鈕 */
     .scroll-top-btn {
       position: fixed;
       right: clamp(14px, 2.5vw, 24px);
@@ -862,15 +824,9 @@
 
     @media (max-width: 900px) {
       .header-bar {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        gap: 8px;
-      }
-      .header-brand,
-      .header-nav-stack,
-      .lesson-pager-group {
-        justify-self: center;
+        flex-direction: column;
         justify-content: center;
+        gap: 8px;
       }
     }
 
@@ -903,12 +859,6 @@
           <button type="button" id="openOverviewMenuBtn">文章總覽</button>
         </div>
       </div>
-
-      <div class="lesson-pager-group">
-        <button type="button" id="prevBtn">上一篇</button>
-        <span id="currentUnitLabel" class="unit-label">第 1 篇 / 共 2 篇</span>
-        <button type="button" id="nextBtn">下一篇</button>
-      </div>
     </div>
   </header>
 
@@ -928,9 +878,10 @@
   </button>
 
   <script>
-    /* =========================================================================
-       巴塞隆納（Barcelona）20 張具體插畫
-       ========================================================================= */
+    const PLAY_ICON = `<svg class="btn-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><polygon points="4,2.5 13.5,8 4,13.5" /></svg>`;
+    const PAUSE_ICON = `<svg class="btn-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3.5" y="2.5" width="3.2" height="11" rx="1" /><rect x="9.3" y="2.5" width="3.2" height="11" rx="1" /></svg>`;
+    const STOP_ICON = `<svg class="btn-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3.5" y="3.5" width="9" height="9" rx="1.2" /></svg>`;
+
     const BCN_ILLUSTRATIONS = [
       {
         id: "sagrada-familia",
@@ -1344,8 +1295,8 @@
               <g class="anim-pulse">
                 <circle cx="0" cy="0" r="4.5" fill="#ffe082" />
                 <line x1="0" y1="-5" x2="0" y2="-18" stroke="#e85a4a" stroke-width="2.2" />
-                <line x1="0" y1="5" x2="0" y2="18" stroke="#e85a4a" stroke-width="2.2" />
-                <line x1="-5" y1="0" x2="-18" y2="0" stroke="#f5b942" stroke-width="2.2" />
+                <line x1="0" y1="5" x2="0" y2="18" stroke="#f5b942" stroke-width="2.2" />
+                <line x1="-5" y1="0" x2="-18" y2="0" stroke="#e85a4a" stroke-width="2.2" />
                 <line x1="5" y1="0" x2="18" y2="0" stroke="#f5b942" stroke-width="2.2" />
               </g>
             </g>
@@ -1475,8 +1426,8 @@
               <g class="anim-pulse">
                 <circle cx="0" cy="0" r="4.5" fill="#ffe082" />
                 <line x1="0" y1="-5" x2="0" y2="-18" stroke="#e85a4a" stroke-width="2.2" />
-                <line x1="0" y1="5" x2="0" y2="18" stroke="#e85a4a" stroke-width="2.2" />
-                <line x1="-5" y1="0" x2="-18" y2="0" stroke="#f5b942" stroke-width="2.2" />
+                <line x1="0" y1="5" x2="0" y2="18" stroke="#f5b942" stroke-width="2.2" />
+                <line x1="-5" y1="0" x2="-18" y2="0" stroke="#e85a4a" stroke-width="2.2" />
                 <line x1="5" y1="0" x2="18" y2="0" stroke="#f5b942" stroke-width="2.2" />
               </g>
             </g>
@@ -1533,9 +1484,6 @@
       return candidates[idx];
     }
 
-    /* =========================================================================
-       學習單元資料（各 12 個單字、6 個片語、3 個文法重點、20 題四語測驗）
-       ========================================================================= */
     const INITIAL_LESSONS = [
       {
         id: "ia-trabajo-educacion",
@@ -2577,113 +2525,18 @@
       }
     ];
 
-    /* =========================================================================
-       本機儲存（localStorage）與跨裝置同步碼工具
-       ========================================================================= */
-    const STORAGE_KEY = "spanish_deep_reader_lessons_v1";
+    const MIN_SPEECH_RATE = 0.5;
+    const MAX_SPEECH_RATE = 2.0;
+    const DEFAULT_SPEECH_RATE = 1.0;
+    const SPEED_PRESETS = [0.5, 1.0, 1.5, 2.0];
 
-    function loadPersistedLessons() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return structuredClone(INITIAL_LESSONS);
-        const parsed = JSON.parse(raw);
-        const list = Array.isArray(parsed)
-          ? parsed
-          : (Array.isArray(parsed.lessons) ? parsed.lessons : null);
-        if (!list || list.length === 0) return structuredClone(INITIAL_LESSONS);
-        return list.map((item, idx) => validateAndNormalizeLesson(item, idx));
-      } catch (e) {
-        return structuredClone(INITIAL_LESSONS);
-      }
-    }
-
-    function persistLessons(list) {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          savedAt: new Date().toISOString(),
-          lessons: list
-        }));
-      } catch (e) {
-        ioStatus = {
-          type: "bad",
-          message: "本機儲存空間已滿或受限，請改用「匯出文章 (JSON)」備份。"
-        };
-      }
-    }
-
-    function toSyncCode(list) {
-      const jsonStr = JSON.stringify(list);
-      const bytes = new TextEncoder().encode(jsonStr);
-      let bin = "";
-      for (let i = 0; i < bytes.length; i++) {
-        bin += String.fromCharCode(bytes[i]);
-      }
-      return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-    }
-
-    function fromSyncCode(codeStr) {
-      const trimmed = String(codeStr || "").trim();
-      if (!trimmed) throw new Error("請先貼上同步碼。");
-      const b64 = trimmed.replace(/-/g, "+").replace(/_/g, "/");
-      const pad = b64.length % 4 ? "=".repeat(4 - (b64.length % 4)) : "";
-      const bin = atob(b64 + pad);
-      const bytes = new Uint8Array(bin.length);
-      for (let i = 0; i < bin.length; i++) {
-        bytes[i] = bin.charCodeAt(i);
-      }
-      const jsonStr = new TextDecoder().decode(bytes);
-      const parsed = JSON.parse(jsonStr);
-      return Array.isArray(parsed)
-        ? parsed
-        : (Array.isArray(parsed.lessons) ? parsed.lessons : [parsed]);
-    }
-
-    function mergeImportedLessons(rawList) {
-      const normalizedList = rawList.map((item, idx) =>
-        validateAndNormalizeLesson(item, lessons.length + idx)
-      );
-
-      let addedCount = 0;
-      let updatedCount = 0;
-      let lastTouchedIndex = currentIndex;
-
-      normalizedList.forEach((newLesson) => {
-        const existingIdx = lessons.findIndex(l => l.id === newLesson.id);
-        if (existingIdx >= 0) {
-          newLesson.unitLabel = lessons[existingIdx].unitLabel;
-          lessons[existingIdx] = newLesson;
-          delete shuffledQuizCache[existingIdx];
-          updatedCount++;
-          lastTouchedIndex = existingIdx;
-        } else {
-          newLesson.unitLabel = `第 ${lessons.length + 1} 篇`;
-          lessons.push(newLesson);
-          addedCount++;
-          lastTouchedIndex = lessons.length - 1;
-        }
-      });
-
-      persistLessons(lessons);
-      currentIndex = lastTouchedIndex;
-      showCa = false;
-      showZh = false;
-      showEn = false;
-      ioStatus = {
-        type: "ok",
-        message: `已儲存並更新：新增 ${addedCount} 篇、更新 ${updatedCount} 篇（目前共 ${lessons.length} 篇，重新整理不遺失）。`
-      };
-      render();
-    }
-
-    let lessons = loadPersistedLessons();
+    let lessons = structuredClone(INITIAL_LESSONS);
     let currentIndex = 0;
     let overviewMenuOpen = false;
     let illusMenuOpen = false;
-    let syncDrawerOpen = false;
-    let syncCodeText = "";
-    let showCa = false;
     let showZh = false;
     let showEn = false;
+    let showCa = false;
     let quizLang = "es";
     let ioStatus = { type: "", message: "" };
     let shuffledQuizCache = {};
@@ -2696,21 +2549,37 @@
 
     let availableVoices = [];
     let selectedEsVoiceURI = "";
-    let selectedCaVoiceURI = "";
     let selectedEnVoiceURI = "";
+    let selectedCaVoiceURI = "";
+    let speechRate = DEFAULT_SPEECH_RATE;
     let speechState = "idle";
     let activeSpeechLang = "es";
 
     const appEl = document.getElementById("app");
-    const currentUnitLabelEl = document.getElementById("currentUnitLabel");
-    const prevBtn = document.getElementById("prevBtn");
-    const nextBtn = document.getElementById("nextBtn");
     const scrollTopBtn = document.getElementById("scrollTopBtn");
     const openOverviewMenuBtn = document.getElementById("openOverviewMenuBtn");
     const closeOverviewMenuBtn = document.getElementById("closeOverviewMenuBtn");
     const overviewBackdrop = document.getElementById("overviewBackdrop");
     const overviewMenuPopover = document.getElementById("overviewMenuPopover");
     const overviewTitleList = document.getElementById("overviewTitleList");
+
+    function roundRate(val) {
+      return Number(Math.min(MAX_SPEECH_RATE, Math.max(MIN_SPEECH_RATE, val)).toFixed(1));
+    }
+
+    function formatRate(val) {
+      return `${roundRate(val).toFixed(1)}x`;
+    }
+
+    function getParagraphsByLang(lesson, langMode) {
+      if (langMode === "ca") {
+        return lesson.caParagraphs && lesson.caParagraphs.length ? lesson.caParagraphs : lesson.esParagraphs;
+      }
+      if (langMode === "en") {
+        return lesson.enParagraphs;
+      }
+      return lesson.esParagraphs;
+    }
 
     function syncHeaderOffset() {
       const headerEl = document.getElementById("topHeader");
@@ -2758,12 +2627,18 @@
       if (!("speechSynthesis" in window)) return;
       availableVoices = window.speechSynthesis.getVoices() || [];
       const esVoices = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("es"));
-      const caVoices = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("ca"));
       const enVoices = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("en"));
+      const caVoices = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("ca"));
 
-      if (!selectedEsVoiceURI && esVoices.length > 0) selectedEsVoiceURI = esVoices[0].voiceURI;
-      if (!selectedCaVoiceURI && caVoices.length > 0) selectedCaVoiceURI = caVoices[0].voiceURI;
-      if (!selectedEnVoiceURI && enVoices.length > 0) selectedEnVoiceURI = enVoices[0].voiceURI;
+      if (esVoices.length > 0 && !esVoices.some(v => v.voiceURI === selectedEsVoiceURI)) {
+        selectedEsVoiceURI = esVoices[0].voiceURI;
+      }
+      if (enVoices.length > 0 && !enVoices.some(v => v.voiceURI === selectedEnVoiceURI)) {
+        selectedEnVoiceURI = enVoices[0].voiceURI;
+      }
+      if (caVoices.length > 0 && !caVoices.some(v => v.voiceURI === selectedCaVoiceURI)) {
+        selectedCaVoiceURI = caVoices[0].voiceURI;
+      }
       render();
     }
 
@@ -2775,10 +2650,10 @@
     function updateSpeechStatusLabel() {
       const el = document.getElementById("speechStatusText");
       if (!el) return;
-      if (speechState === "speaking-es") el.textContent = "正在朗讀西文...";
-      else if (speechState === "speaking-ca") el.textContent = "正在朗讀加泰隆尼亞文...";
-      else if (speechState === "speaking-en") el.textContent = "正在朗讀英文...";
-      else if (speechState === "paused") el.textContent = "已暫停朗讀";
+      if (speechState === "speaking-es") el.textContent = `正在朗讀西文（${formatRate(speechRate)}）...`;
+      else if (speechState === "speaking-en") el.textContent = `正在朗讀英文（${formatRate(speechRate)}）...`;
+      else if (speechState === "speaking-ca") el.textContent = `正在朗讀加泰文（${formatRate(speechRate)}）...`;
+      else if (speechState === "paused") el.textContent = `已暫停朗讀（${formatRate(speechRate)}）`;
       else el.textContent = "待命／已停止";
     }
 
@@ -2817,13 +2692,13 @@
       const utter = new SpeechSynthesisUtterance(text);
       const uriMap = {
         es: selectedEsVoiceURI,
-        ca: selectedCaVoiceURI,
-        en: selectedEnVoiceURI
+        en: selectedEnVoiceURI,
+        ca: selectedCaVoiceURI
       };
       const fallbackLangMap = {
         es: "es-ES",
-        ca: "ca-ES",
-        en: "en-US"
+        en: "en-US",
+        ca: "ca-ES"
       };
       const chosenVoice = availableVoices.find(v => v.voiceURI === uriMap[langMode]);
 
@@ -2833,7 +2708,7 @@
       } else {
         utter.lang = fallbackLangMap[langMode] || "es-ES";
       }
-      utter.rate = 0.94;
+      utter.rate = roundRate(speechRate);
 
       utter.onstart = () => {
         speechState = `speaking-${langMode}`;
@@ -2851,6 +2726,19 @@
       speechState = `speaking-${langMode}`;
       updateSpeechStatusLabel();
       window.speechSynthesis.speak(utter);
+    }
+
+    function setSpeechRate(nextRate) {
+      const clamped = roundRate(nextRate);
+      if (clamped === speechRate) return;
+      speechRate = clamped;
+      const wasSpeaking = speechState.startsWith("speaking-");
+      const currentLesson = lessons[currentIndex];
+      const langToReplay = activeSpeechLang;
+      render();
+      if (wasSpeaking && currentLesson) {
+        startSpeech(getParagraphsByLang(currentLesson, langToReplay), langToReplay);
+      }
     }
 
     function applyMotionPreference() {
@@ -2914,7 +2802,7 @@
 
       ioStatus = {
         type: "ok",
-        message: `已匯出 ${lessons.length} 篇學習單元為 JSON 檔案（可傳至手機再匯入）。`
+        message: `已匯出 ${lessons.length} 篇學習單元為 JSON 檔案。`
       };
       render();
     }
@@ -2961,7 +2849,40 @@
           const rawList = Array.isArray(parsed)
             ? parsed
             : (Array.isArray(parsed.lessons) ? parsed.lessons : [parsed]);
-          mergeImportedLessons(rawList);
+
+          const normalizedList = rawList.map((item, idx) =>
+            validateAndNormalizeLesson(item, lessons.length + idx)
+          );
+
+          let addedCount = 0;
+          let updatedCount = 0;
+          let lastTouchedIndex = currentIndex;
+
+          normalizedList.forEach((newLesson) => {
+            const existingIdx = lessons.findIndex(l => l.id === newLesson.id);
+            if (existingIdx >= 0) {
+              newLesson.unitLabel = lessons[existingIdx].unitLabel;
+              lessons[existingIdx] = newLesson;
+              delete shuffledQuizCache[existingIdx];
+              updatedCount++;
+              lastTouchedIndex = existingIdx;
+            } else {
+              newLesson.unitLabel = `第 ${lessons.length + 1} 篇`;
+              lessons.push(newLesson);
+              addedCount++;
+              lastTouchedIndex = lessons.length - 1;
+            }
+          });
+
+          currentIndex = lastTouchedIndex;
+          showZh = false;
+          showEn = false;
+          showCa = false;
+          ioStatus = {
+            type: "ok",
+            message: `匯入完成：新增 ${addedCount} 篇、更新 ${updatedCount} 篇（目前共 ${lessons.length} 篇）。`
+          };
+          render();
         } catch (err) {
           ioStatus = {
             type: "bad",
@@ -2975,17 +2896,14 @@
 
     function resetBuiltInLessons() {
       lessons = structuredClone(INITIAL_LESSONS);
-      try {
-        localStorage.removeItem(STORAGE_KEY);
-      } catch (e) {}
       shuffledQuizCache = {};
       currentIndex = 0;
-      showCa = false;
       showZh = false;
       showEn = false;
+      showCa = false;
       ioStatus = {
         type: "ok",
-        message: "已還原為內建初始文章清單，並清除本機已匯入紀錄。"
+        message: "已還原為內建初始文章清單。"
       };
       render();
     }
@@ -3033,10 +2951,6 @@
     function render() {
       const lesson = lessons[currentIndex];
       const activeQuiz = getActiveQuiz(currentIndex);
-
-      currentUnitLabelEl.textContent = `${lesson.unitLabel || `第 ${currentIndex + 1} 篇`} / 共 ${lessons.length} 篇`;
-      prevBtn.disabled = currentIndex === 0;
-      nextBtn.disabled = currentIndex === lessons.length - 1;
 
       if (overviewMenuOpen) {
         renderOverviewMenuItems();
@@ -3093,23 +3007,14 @@
 
         <section class="io-bar">
           <div>
-            <div class="io-title">本機文章管理（自動儲存 · 匯入／匯出 JSON · 跨裝置同步）</div>
-            <div class="io-desc">已自動存於本機瀏覽器（重新整理不遺失）；電腦匯入後可匯出 JSON 或用「跨裝置同步碼」傳到手機。</div>
+            <div class="io-title">本機文章管理（匯入／匯出 JSON）</div>
+            <div class="io-desc">可匯出目前所有文章備份，或從本機選取 .json 文章檔匯入新增／更新。</div>
           </div>
           <div class="io-actions">
             <button type="button" id="exportJsonBtn">匯出文章 (JSON)</button>
             <button type="button" id="importJsonBtn">匯入文章 (JSON)</button>
-            <button type="button" id="toggleSyncBtn" class="${syncDrawerOpen ? "active-pill" : ""}">跨裝置同步碼</button>
             <button type="button" id="resetDefaultBtn">還原內建</button>
             <input type="file" id="jsonFileInput" accept=".json,application/json" style="display:none;" />
-          </div>
-          <div id="syncDrawer" class="sync-drawer ${syncDrawerOpen ? "open" : ""}">
-            <div class="sync-btns">
-              <button type="button" class="primary" id="genSyncCodeBtn">產生目前全部文章同步碼（電腦端）</button>
-              <button type="button" id="copySyncCodeBtn">複製同步碼</button>
-              <button type="button" class="primary" id="applySyncCodeBtn">套用同步碼（手機端）</button>
-            </div>
-            <textarea id="syncCodeTextarea" class="sync-textarea" placeholder="電腦端點「產生目前全部文章同步碼」取得代碼；手機端貼上同步碼後點「套用同步碼」即可同步。">${syncCodeText}</textarea>
           </div>
           <div id="ioStatusBox" class="io-status ${ioStatus.message ? `show ${ioStatus.type}` : ""}">
             ${ioStatus.message}
@@ -3130,48 +3035,53 @@
           </div>
 
           <div class="audio-panel">
-            <div class="audio-controls-row">
-              <button type="button" class="primary" id="playEsBtn">朗讀西文</button>
-              <button type="button" id="playCaBtn">朗讀加泰隆尼亞文</button>
-              <button type="button" id="playEnBtn">朗讀英文</button>
-              <button type="button" id="pauseSpeechBtn">${speechState === "paused" ? "繼續朗讀" : "暫停朗讀"}</button>
-              <button type="button" id="stopSpeechBtn">停止朗讀</button>
+            <div class="audio-row" role="group" aria-label="朗讀控制第一排">
+              <button type="button" class="primary btn-with-icon" id="playEsBtn">${PLAY_ICON}<span>西文</span></button>
+              <button type="button" class="btn-with-icon" id="playEnBtn">${PLAY_ICON}<span>英文</span></button>
+              <button type="button" class="btn-with-icon" id="playCaBtn">${PLAY_ICON}<span>加泰文</span></button>
+              <button type="button" class="btn-with-icon" id="pauseSpeechBtn">${PAUSE_ICON}<span>${speechState === "paused" ? "繼續" : "暫停"}</span></button>
+              <button type="button" class="btn-with-icon" id="stopSpeechBtn">${STOP_ICON}<span>停止</span></button>
               <span id="speechStatusText" class="speech-status">待命／已停止</span>
             </div>
-            <div class="voice-select-row">
+
+            <div class="audio-row" role="group" aria-label="朗讀速度第二排">
+              <span class="speed-label">速度</span>
+              ${SPEED_PRESETS.map(rate => `
+                <button
+                  type="button"
+                  data-speed-rate="${rate}"
+                  class="${speechRate === rate ? "active-pill" : ""}"
+                >${rate.toFixed(1)}x</button>
+              `).join("")}
+            </div>
+
+            <div class="audio-row" role="group" aria-label="朗讀聲線第三排">
               <label class="voice-field">
                 <span>西文聲線：</span>
                 <select id="esVoiceSelect">${buildVoiceOptions("es", selectedEsVoiceURI)}</select>
               </label>
               <label class="voice-field">
-                <span>加泰隆尼亞文聲線：</span>
-                <select id="caVoiceSelect">${buildVoiceOptions("ca", selectedCaVoiceURI)}</select>
-              </label>
-              <label class="voice-field">
                 <span>英文聲線：</span>
                 <select id="enVoiceSelect">${buildVoiceOptions("en", selectedEnVoiceURI)}</select>
+              </label>
+              <label class="voice-field">
+                <span>加泰文聲線：</span>
+                <select id="caVoiceSelect">${buildVoiceOptions("ca", selectedCaVoiceURI)}</select>
               </label>
             </div>
           </div>
 
-          <div class="audio-controls-row" style="margin-top: 12px;">
-            <button type="button" id="toggleCaBtn" class="${showCa ? "active-pill" : ""}">
-              ${showCa ? "隱藏加泰隆尼亞文" : "顯示加泰隆尼亞文"}
-            </button>
+          <div class="audio-row" style="margin-top: 12px;">
             <button type="button" id="toggleZhBtn" class="${showZh ? "active-pill" : ""}">
               ${showZh ? "隱藏中文翻譯" : "顯示中文翻譯"}
             </button>
             <button type="button" id="toggleEnBtn" class="${showEn ? "active-pill" : ""}">
               ${showEn ? "隱藏英文翻譯" : "顯示英文翻譯"}
             </button>
+            <button type="button" id="toggleCaBtn" class="${showCa ? "active-pill" : ""}">
+              ${showCa ? "隱藏加泰文" : "顯示加泰文"}
+            </button>
           </div>
-
-          ${showCa && lesson.caParagraphs && lesson.caParagraphs.length ? `
-            <div class="ca-text">
-              <span class="trans-label">加泰隆尼亞文（Català）${lesson.caTitle ? ` — ${lesson.caTitle}` : ""}</span>
-              ${lesson.caParagraphs.map(p => `<p>${p}</p>`).join("")}
-            </div>
-          ` : ""}
 
           ${showZh && lesson.zhParagraphs.length ? `
             <div class="zh-text">
@@ -3184,6 +3094,13 @@
             <div class="en-text">
               <span class="trans-label">英文翻譯（English translation）</span>
               ${lesson.enParagraphs.map(p => `<p>${p}</p>`).join("")}
+            </div>
+          ` : ""}
+
+          ${showCa && lesson.caParagraphs && lesson.caParagraphs.length ? `
+            <div class="ca-text">
+              <span class="trans-label">加泰隆尼亞文（Català）${lesson.caTitle ? ` — ${lesson.caTitle}` : ""}</span>
+              ${lesson.caParagraphs.map(p => `<p>${p}</p>`).join("")}
             </div>
           ` : ""}
         </section>
@@ -3281,7 +3198,6 @@
       syncHeaderOffset();
       updateSpeechStatusLabel();
 
-      // 插畫上一張／下一張與選單開關
       document.getElementById("prevIllusBtn").addEventListener("click", () => {
         const idx = BCN_ILLUSTRATIONS.findIndex(i => i.id === currentIllus.id);
         const prevIdx = (idx - 1 + BCN_ILLUSTRATIONS.length) % BCN_ILLUSTRATIONS.length;
@@ -3334,7 +3250,6 @@
         render();
       });
 
-      // JSON 匯入／匯出與跨裝置同步碼
       document.getElementById("exportJsonBtn").addEventListener("click", exportLessonsJson);
       const fileInput = document.getElementById("jsonFileInput");
       document.getElementById("importJsonBtn").addEventListener("click", () => fileInput.click());
@@ -3346,90 +3261,43 @@
       });
       document.getElementById("resetDefaultBtn").addEventListener("click", resetBuiltInLessons);
 
-      document.getElementById("toggleSyncBtn").addEventListener("click", () => {
-        syncDrawerOpen = !syncDrawerOpen;
-        render();
-      });
-
-      const syncArea = document.getElementById("syncCodeTextarea");
-      if (syncArea) {
-        syncArea.addEventListener("input", (e) => {
-          syncCodeText = e.target.value;
-        });
-      }
-
-      document.getElementById("genSyncCodeBtn").addEventListener("click", () => {
-        syncCodeText = toSyncCode(lessons);
-        ioStatus = {
-          type: "ok",
-          message: `已產生目前 ${lessons.length} 篇的跨裝置同步碼，請複製並傳到手機套用。`
-        };
-        render();
-      });
-
-      document.getElementById("copySyncCodeBtn").addEventListener("click", () => {
-        const val = syncCodeText || toSyncCode(lessons);
-        syncCodeText = val;
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(val).then(() => {
-            ioStatus = { type: "ok", message: "已複製同步碼到剪貼簿！" };
-            render();
-          }).catch(() => {
-            ioStatus = { type: "ok", message: "請手動全選下方同步碼並複製。" };
-            render();
-          });
-        } else {
-          ioStatus = { type: "ok", message: "請手動全選下方同步碼並複製。" };
-          render();
-        }
-      });
-
-      document.getElementById("applySyncCodeBtn").addEventListener("click", () => {
-        try {
-          const rawList = fromSyncCode(syncCodeText);
-          mergeImportedLessons(rawList);
-        } catch (err) {
-          ioStatus = {
-            type: "bad",
-            message: `同步碼套用失敗：${err.message || "請確認同步碼是否完整。"}`
-          };
-          render();
-        }
-      });
-
-      // 朗讀、暫停、停止與聲線選擇
       document.getElementById("playEsBtn").addEventListener("click", () => startSpeech(lesson.esParagraphs, "es"));
-      document.getElementById("playCaBtn").addEventListener("click", () => {
-        const caList = lesson.caParagraphs && lesson.caParagraphs.length ? lesson.caParagraphs : lesson.esParagraphs;
-        startSpeech(caList, "ca");
-      });
       document.getElementById("playEnBtn").addEventListener("click", () => startSpeech(lesson.enParagraphs, "en"));
+      document.getElementById("playCaBtn").addEventListener("click", () => {
+        startSpeech(getParagraphsByLang(lesson, "ca"), "ca");
+      });
 
       document.getElementById("pauseSpeechBtn").addEventListener("click", () => {
         togglePauseSpeech();
-        document.getElementById("pauseSpeechBtn").textContent =
-          speechState === "paused" ? "繼續朗讀" : "暫停朗讀";
+        const labelEl = document.querySelector("#pauseSpeechBtn span");
+        if (labelEl) {
+          labelEl.textContent = speechState === "paused" ? "繼續" : "暫停";
+        }
       });
       document.getElementById("stopSpeechBtn").addEventListener("click", () => {
         stopSpeech();
-        document.getElementById("pauseSpeechBtn").textContent = "暫停朗讀";
+        const labelEl = document.querySelector("#pauseSpeechBtn span");
+        if (labelEl) {
+          labelEl.textContent = "暫停";
+        }
+      });
+
+      document.querySelectorAll("[data-speed-rate]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          setSpeechRate(Number(btn.getAttribute("data-speed-rate")));
+        });
       });
 
       document.getElementById("esVoiceSelect").addEventListener("change", (e) => {
         selectedEsVoiceURI = e.target.value;
       });
-      document.getElementById("caVoiceSelect").addEventListener("change", (e) => {
-        selectedCaVoiceURI = e.target.value;
-      });
       document.getElementById("enVoiceSelect").addEventListener("change", (e) => {
         selectedEnVoiceURI = e.target.value;
       });
-
-      // 翻譯開關
-      document.getElementById("toggleCaBtn").addEventListener("click", () => {
-        showCa = !showCa;
-        render();
+      document.getElementById("caVoiceSelect").addEventListener("change", (e) => {
+        selectedCaVoiceURI = e.target.value;
       });
+
       document.getElementById("toggleZhBtn").addEventListener("click", () => {
         showZh = !showZh;
         render();
@@ -3438,8 +3306,11 @@
         showEn = !showEn;
         render();
       });
+      document.getElementById("toggleCaBtn").addEventListener("click", () => {
+        showCa = !showCa;
+        render();
+      });
 
-      // 測驗語系切換與批改
       document.getElementById("langEsBtn").addEventListener("click", () => {
         quizLang = "es";
         render();
@@ -3525,7 +3396,6 @@
       });
     }
 
-    // 點擊外部收合插畫選單
     document.addEventListener("click", (e) => {
       if (illusMenuOpen && !e.target.closest(".bcn-menu-wrap")) {
         illusMenuOpen = false;
@@ -3539,7 +3409,6 @@
       }
     });
 
-    // 文章總覽彈窗開關
     openOverviewMenuBtn.addEventListener("click", () => {
       setOverviewMenu(!overviewMenuOpen);
     });
@@ -3579,17 +3448,14 @@
       if (newIndex >= 0 && newIndex < lessons.length) {
         stopSpeech();
         currentIndex = newIndex;
-        showCa = false;
         showZh = false;
         showEn = false;
+        showCa = false;
         ioStatus = { type: "", message: "" };
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     }
-
-    prevBtn.addEventListener("click", () => switchLesson(currentIndex - 1));
-    nextBtn.addEventListener("click", () => switchLesson(currentIndex + 1));
 
     scrollTopBtn.addEventListener("click", () => {
       window.scrollTo({ top: 0, behavior: "smooth" });
