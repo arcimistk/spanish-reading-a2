@@ -26,6 +26,12 @@
       --warm-border: #d9be8c;
       --warm-shadow: #d4b47c;
       --primary-shadow: #8c3b0b;
+      --nav-btn: #e8f3fb;
+      --nav-btn-hover: #d6eaf8;
+      --nav-text: #111111;
+      --nav-border: #9bc2df;
+      --nav-shadow: #89b3d4;
+      --nav-active-bg: #bddcf4;
       --accent: #1d5d8c;
       --accent-light: #e8f3fb;
       --ca-color: #2c6e49;
@@ -111,6 +117,29 @@
       gap: 8px;
     }
 
+    .header-nav-stack button {
+      background: var(--nav-btn);
+      color: var(--nav-text);
+      border-color: var(--nav-border);
+      box-shadow: 0 3px 0 var(--nav-shadow);
+    }
+
+    .header-nav-stack button:hover:not(:disabled) {
+      background: var(--nav-btn-hover);
+      box-shadow: 0 4px 0 var(--nav-shadow);
+    }
+
+    .header-nav-stack button:active:not(:disabled) {
+      box-shadow: 0 1px 0 var(--nav-shadow);
+    }
+
+    .header-nav-stack button.active-pill {
+      background: var(--nav-active-bg);
+      border-color: var(--accent);
+      color: #111111;
+      box-shadow: 0 3px 0 var(--nav-shadow);
+    }
+
     .overview-menu-backdrop {
       position: fixed;
       inset: 0;
@@ -173,15 +202,28 @@
       display: flex;
       flex-direction: column;
       gap: 4px;
+      background: var(--nav-btn);
+      color: #111111;
+      border: 1px solid var(--nav-border);
+      box-shadow: 0 3px 0 var(--nav-shadow);
+    }
+    .overview-title-item-btn:hover:not(:disabled) {
+      background: var(--nav-btn-hover);
+      box-shadow: 0 4px 0 var(--nav-shadow);
+    }
+    .overview-title-item-btn:active:not(:disabled) {
+      box-shadow: 0 1px 0 var(--nav-shadow);
     }
     .overview-title-item-btn.active {
-      background: #eed8aa;
-      border-color: var(--primary);
+      background: var(--nav-active-bg);
+      border-color: var(--accent);
+      color: #111111;
     }
 
     .overview-item-meta {
       font-size: 0.8rem;
-      color: var(--muted);
+      color: #111111;
+      font-weight: 400;
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
@@ -189,8 +231,8 @@
 
     .overview-item-heading {
       font-size: 0.98rem;
-      font-weight: 700;
-      color: var(--text);
+      font-weight: 400;
+      color: #111111;
     }
 
     button {
@@ -201,7 +243,7 @@
       padding: 6px 12px;
       border-radius: 9px;
       font-size: clamp(0.84rem, 0.3vw + 0.78rem, 0.92rem);
-      font-weight: 600;
+      font-weight: 400;
       box-shadow: 0 3px 0 var(--warm-shadow);
       transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
     }
@@ -221,6 +263,7 @@
       background: var(--primary);
       color: #fffdf9;
       border-color: var(--primary);
+      font-weight: 400;
       box-shadow: 0 3px 0 var(--primary-shadow);
     }
 
@@ -238,6 +281,7 @@
       background: #eed8aa;
       border-color: var(--primary);
       color: var(--primary-hover);
+      font-weight: 400;
       box-shadow: 0 3px 0 var(--warm-shadow);
     }
 
@@ -338,6 +382,7 @@
       font-size: 0.83rem;
       text-align: center;
       white-space: nowrap;
+      font-weight: 400;
     }
 
     .bcn-svg-frame {
@@ -382,6 +427,7 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
+      font-weight: 400;
     }
     .bcn-thumb-btn.active {
       background: #eed8aa;
@@ -397,7 +443,7 @@
     }
     .bcn-thumb-label {
       font-size: 0.8rem;
-      font-weight: 700;
+      font-weight: 400;
       line-height: 1.3;
     }
 
@@ -808,7 +854,7 @@
       padding: 0;
       border-radius: 50%;
       font-size: 1.25rem;
-      font-weight: 800;
+      font-weight: 400;
       line-height: 1;
       display: inline-flex;
       align-items: center;
@@ -883,6 +929,22 @@
     const PLAY_ICON = `<svg class="btn-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><polygon points="4,2.5 13.5,8 4,13.5" /></svg>`;
     const PAUSE_ICON = `<svg class="btn-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3.5" y="2.5" width="3.2" height="11" rx="1" /><rect x="9.3" y="2.5" width="3.2" height="11" rx="1" /></svg>`;
     const STOP_ICON = `<svg class="btn-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3.5" y="3.5" width="9" height="9" rx="1.2" /></svg>`;
+
+    const ES_VOICE_WHITELIST = [
+      { name: "Mónica", displayLang: "es-ES", langs: ["es-ES"] },
+      { name: "Eddy", displayLang: "es-ES", langs: ["es-ES"] }
+    ];
+
+    const EN_VOICE_WHITELIST = [
+      { name: "Daniel", displayLang: "en-UK", langs: ["en-UK", "en-GB"] },
+      { name: "Karen", displayLang: "en-AU", langs: ["en-AU"] },
+      { name: "Samantha", displayLang: "en-US", langs: ["en-US"] },
+      { name: "Whisper", displayLang: "en-US", langs: ["en-US"] },
+      { name: "Organ", displayLang: "en-US", langs: ["en-US"] },
+      { name: "Cellos", displayLang: "en-US", langs: ["en-US"] },
+      { name: "Zarvox", displayLang: "en-US", langs: ["en-US"] },
+      { name: "Good News", displayLang: "en-US", langs: ["en-US"] }
+    ];
 
     const BCN_ILLUSTRATIONS = [
       {
@@ -2573,6 +2635,42 @@
       }
     }
 
+    function normalizeVoiceName(str) {
+      return String(str || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    function getOrderedWhitelistVoices(whitelist) {
+      const result = [];
+      const usedURIs = new Set();
+
+      whitelist.forEach(spec => {
+        const targetNorm = normalizeVoiceName(spec.name);
+        const allowedLangs = (spec.langs || []).map(l => l.toLowerCase());
+        const matched = availableVoices.find(v => {
+          if (!v || usedURIs.has(v.voiceURI)) return false;
+          const vNameNorm = normalizeVoiceName(v.name);
+          const vLangNorm = String(v.lang || "").toLowerCase().replace("_", "-");
+          const nameMatches = vNameNorm === targetNorm || vNameNorm.startsWith(targetNorm + " ");
+          const langMatches = allowedLangs.length === 0 || allowedLangs.some(al => vLangNorm === al.toLowerCase() || vLangNorm.startsWith(al.toLowerCase() + "-"));
+          return nameMatches && langMatches;
+        });
+
+        if (matched) {
+          usedURIs.add(matched.voiceURI);
+          result.push({
+            voiceURI: matched.voiceURI,
+            label: `${spec.name} (${spec.displayLang})`
+          });
+        }
+      });
+
+      return result;
+    }
+
     function roundRate(val) {
       return Number(Math.min(MAX_SPEECH_RATE, Math.max(MIN_SPEECH_RATE, val)).toFixed(1));
     }
@@ -2636,16 +2734,27 @@
     function loadVoices() {
       if (!("speechSynthesis" in window)) return;
       availableVoices = window.speechSynthesis.getVoices() || [];
-      const esVoices = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("es"));
-      const enVoices = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("en"));
+
+      const esWhitelistVoices = getOrderedWhitelistVoices(ES_VOICE_WHITELIST);
+      const enWhitelistVoices = getOrderedWhitelistVoices(EN_VOICE_WHITELIST);
       const caVoices = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("ca"));
 
-      if (esVoices.length > 0 && !esVoices.some(v => v.voiceURI === selectedEsVoiceURI)) {
-        selectedEsVoiceURI = esVoices[0].voiceURI;
+      if (esWhitelistVoices.length > 0) {
+        if (!esWhitelistVoices.some(v => v.voiceURI === selectedEsVoiceURI)) {
+          selectedEsVoiceURI = esWhitelistVoices[0].voiceURI;
+        }
+      } else {
+        selectedEsVoiceURI = "";
       }
-      if (enVoices.length > 0 && !enVoices.some(v => v.voiceURI === selectedEnVoiceURI)) {
-        selectedEnVoiceURI = enVoices[0].voiceURI;
+
+      if (enWhitelistVoices.length > 0) {
+        if (!enWhitelistVoices.some(v => v.voiceURI === selectedEnVoiceURI)) {
+          selectedEnVoiceURI = enWhitelistVoices[0].voiceURI;
+        }
+      } else {
+        selectedEnVoiceURI = "";
       }
+
       if (caVoices.length > 0 && !caVoices.some(v => v.voiceURI === selectedCaVoiceURI)) {
         selectedCaVoiceURI = caVoices[0].voiceURI;
       }
@@ -2918,8 +3027,30 @@
       render();
     }
 
-    function buildVoiceOptions(prefix, selectedURI) {
-      const filtered = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith(prefix));
+    function buildVoiceOptions(mode, selectedURI) {
+      if (mode === "es") {
+        const esList = getOrderedWhitelistVoices(ES_VOICE_WHITELIST);
+        if (esList.length === 0) {
+          return `<option value="">無符合聲線</option>`;
+        }
+        return esList.map(v => {
+          const isSel = v.voiceURI === selectedURI ? "selected" : "";
+          return `<option value="${v.voiceURI}" ${isSel}>${v.label}</option>`;
+        }).join("");
+      }
+
+      if (mode === "en") {
+        const enList = getOrderedWhitelistVoices(EN_VOICE_WHITELIST);
+        if (enList.length === 0) {
+          return `<option value="">無符合聲線</option>`;
+        }
+        return enList.map(v => {
+          const isSel = v.voiceURI === selectedURI ? "selected" : "";
+          return `<option value="${v.voiceURI}" ${isSel}>${v.label}</option>`;
+        }).join("");
+      }
+
+      const filtered = availableVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith("ca"));
       const list = filtered.length > 0 ? filtered : availableVoices;
       if (list.length === 0) {
         return `<option value="">系統預設語音</option>`;
